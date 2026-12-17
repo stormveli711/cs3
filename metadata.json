@@ -1,0 +1,6 @@
+{
+  "name": "Strike Ops 4v4 - Tactical FPS",
+  "description": "4v4 takım tabanlı taktiksel 3D FPS silah oyunu. Arkadaşlarınla veya taktiksel botlarla oyna, B tuşuyla marketten silah satın al, Dust ve Cyber haritalarında çatış!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
